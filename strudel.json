@@ -2,6 +2,7 @@
     "_base": "https://raw.githubusercontent.com/superdirtspatz/samples/main/",
 
     "airhorn": "airhorn.wav",
+	"whistle": "whistle.wav",
     "hit_": "smk-inst_6.wav",
 
       "one_kato": {"a#5": "kato/kato_0.wav"},
