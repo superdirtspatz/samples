@@ -366,7 +366,7 @@
  
 "aah": ["vowels/female_ahh_01.wav","vowels/female_ahh_02.wav"],
 "eeh": ["vowels/female_ehh_01.wav","vowels/female_ehh_02.wav"],
-"iih": ["vowels/female_ihh_02.wav","vowels/female_ihh_01.wav"],
+"iih": ["vowels/female_ihh_02.wav","vowels/female_iih_01.wav"],
 "ooh": ["vowels/female_ohh_01.wav","vowels/female_ohh_02.wav"],
 "uuh": ["vowels/female_uhh_01.wav","vowels/female_uhh_0.wav"],
 
